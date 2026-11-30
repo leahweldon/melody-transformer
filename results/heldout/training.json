@@ -1,0 +1,655 @@
+{
+  "device": "Tesla T4",
+  "torch": "2.11.0+cu130",
+  "mixed_precision": true,
+  "split": "by tune: 10% of tunes (all their keys) held out, shuffled with seed 0",
+  "val_tunes": [
+    "CDFCCDCaDRCCDdDCaDGaGCDFCCDCaDRCCDdDCaDCCGaRdDCCGaGRDDDDDCDDDCDDDDFFCDCaGDCCDCaGDCCDDCDDDDDCDDDaDCaGDCCGDCGDCCRGFGaGFCaCDCAAGAaGRFGFGaGFCaCDCGAGAaGRDGFGGFGGFGFRGFCaCDCaGFGCDFCCDCaDRCCDdDCaDGaGCDFCCDCaDRCCDdDCaDCCGaRCDFCCDCaDRCCDdDCaDGaGCDFCCDCaDRCCDdDCaDCCGaRDDDDDCDDDCDDDDFFCDCaGDCCDCaGDCCDDCDDDDDCDDDaDCaGDCCGDCGDCCRGFGaGFCaCDCAAGAaGRDGFGGFGGFGFRGFCaCDCaGFGCDFCCDCaDRCCDdDCaDGaGCDFCCDCaDRCCDdDCaDCCGaRCDFCCDCaDRCCDdDCaDGaGCDFCCDCaDRCCDdDCaDCCGaRaAGFaAGaAAGGFaaAGaAGFaAGaAAGGFaaAGaAGFaAGaAAGGFaaAGaAGFaAGaAAGGFaaAGGFCaCDRCaGFGCDFCCDCaDRCCDdDCaDGaGCDFCCDCaDRCCDdDCaDCCGaRCDFCCDCaDRCCDdDCaDGaGCDFCCDCaDRCCDdDCaDCCGaRaAGFaAGaAAGGFaaAGaAGFaAGaAAGGFaaAGaAGFaAGaAAGGFaaAGaAGFaAGaAAGGFaaAG",
+    "RCBAAARCBAARBBABBBBBBAARCBAAARCBAARBBABBBBBBAAffffffccccfffffccccfffffcBAARBfffffffccccfffffccccfffffcBABARBAfRAfRBBCBAAAABARBAfRBAfRBBCBAAAABAREfCBBBAABCBABACBAAAABBffABAfRAfRBBCBAAAABARCBAAARCBAARBBABBBBBBAARCBAAARCBAARBBABBBBBBAAffffffccccfffffccccfffffcBAARBfffffffccccfffffcBccfffffcBABARBAfRAfRBBCBAAAABARBAfRBAfRBBCBAAAABAREfCBBBAABCBABACBAAAABBffABAfRAfRBBCBAAAABAREEEEEEEEEEEEEEEEEEEEEEEEEEEEEEccEEEcccRBEEccccBBBBBAAEfAfAfBREfAfAfBEfAAAAAAAAABBAfRAfRBBCBAAAABARBAfRBAfRBBCBAAAABAREfCBBBAABCBABACBAAAABBffABAfRAfRBBCBAAAABARBAfRAfRBBCBAAAABARBAfRBAfRBBCBAAAABAREfCBBBAABCBABACBAAAABBffABAfRAfRBBCBAAAABA",
+    "RCCBCBAREEEDECRCDDBBAACRCCBCDARCCBCBAREEEDEDCRCDCCBCCDARCCBCDARGERCEGEDCRCdDCCAGDDEDCARGEREGEDCRCdDCCAGGDDEDCARdDCEGEDCACRAEEEDCCGARFFFFGECRFFFEDCRCCBCBAREEEDECRCDDBBAACRCCBCDARCCBCBAREEEDEDCRCDCCBCCDARCCBCDARGERCEGEDCRCdDCCAGDDEDCARGEREGEDCRCdDCCAGGDDEDCARdDCEGEDCACRAEEEDCCGARFFFFGECRFFFEDCECGRGERCEGEDDRCdDCCAGDDEDCACdDCCAGDDEDCARdDCEGEDCACRAEEEDCCGARFFFFGECRFFFEDCRFFFFGEDCAEEEDCCGARFFFFGECEEEDCCGARFFFFGEDEEEDCCRFFFFGECEEEDCCDCARFFFAGECAdDCDECARFFFFGEDCDEEEEDCCGARFFFAGEDCAEEEDCCGARFFFFGECEEEDCCGARFFFFGEC",
+    "RCCCCCCCCCAGCCCCCCCCCCRCCCCCCCCCCAGCCCCCCCCCRCCCCCCCCCCAGFCCCCCCCCCDAGCCCCCCCCCCCCRCCCCCCCCCDFDFDFDFDFDFDFRDDDDFDFDFDFDFFDFDFDFDFDFDFDFFFFFDFDFDFFDFDDRCCCCCCCCCAGCCCCCCCCCCRCCCCCCCCCAGFCCCCCCCCCRCCCCCCCCCCAGFCCCCCCCCCDAGCCCCCCCCCCCCRCCCCCCCCCRGGGFGGGFGAaAFFDDCCCaAAGGACCCGGFGFGFARCCGGFGFGFGFAFFDCFFFFAFFDCFFDDCFFCAFAAAAAAaAGFGAAFDCGGAFRAFDCGGAFAAaAAAAACAGGFGAAaAACCGGACDGADCDDGGACAaAGFARCCAaAGFGAGFDCRCCCCCCCCCAGCCCCCCCCCCRCCCCCCCCCCAGCCCCCCCCCRCCCCCCCCCCAGFCCCCCCCCCDAGCCCCCCCCCCCCRCCCCCCCCC",
+    "RCCCCCCCRCCCCCCCCCCDCDCCCCCCCCCCCCCCCCCCCDCDCCCCCCCCCCCCCCCCCCCCCCCCCCCCDCDCDCDDRCCCCCCCRCCCCCCCRCCCCCCCCCCDCDCCCCCCCCCCCCCCCCCCCDCDCCCCCCCCCCCCCCCCCCCCCCCCCCCCDCDCDCDDRCCCCCCCRCCCCCCCRCCCCCCCRCCCCCCCCCCDCDCCCCCCCCCCCCCCCCCCCDCDCCCCCCCCCCCCCCCCCCCCCCCCCCCCDCDCDCDDRCCCCCCCCDCDCDCDDRCCCCCCCRCCCCCCCRCCCCCCCRCCCCCCCRCDCDCRCDCDCRCDCDC",
+    "RCCCCCCDBRBBAGFEAARCCCCCCDBRBBAGFEAARABCCCDDCCRBCCCCDCRBCRAaaAaCCAGFGFRaaaaaaAFAAGRaaaAAACCCCCCaAAGRCCCCaAAGRCCCCCCDBRBBAGFEAARCCCCCCDBRBBAGFEAARABCCCDDCCRBCCCCDCRBCRAaaAaCCAGFGFRaaaaaaAFAAGRaaaAAACCCCCCaAAGRCCCCaAAGRCCCCaAAGRCCCCaAAG",
+    "RCCCCCCdRaaaaaaagGFRCCCCCCCGgaaaaGFFFddRFFddRdFdFdGgGFRCCCCCCCDddDRDdFfRdddFffFRDdFfffFdfffffffFFFFRDdFaRfggggFdcRFfFFdcdRaBdDgRCCCCCCdRaaaaaaagGFRCCCCCCCGgaaaaGFFFddRFFddRdFdFdGgGFRCCCCCCCDddDRDdFfRdddFffFRDdFfffFdfffffffFFFFRDdFaRfggggFdcRFfFFdcdRgABDEDCRCCCGGGFRaaGaGCaRaGFFdddFGGFDdFfRdddFffFRDdFfffFdfffffffFFFFRDdFaRfggggFdcRFfgRacffagaRgFFFDdFRacffagaRacacaccacacdcdcdDdcaRcad",
+    "RCCCCCRGACCCCDRGACCCCCaaaCCRaCdDCCRACCCCDCARACCCCCCCCCRAEGACAGAGEAGEAEGACAGAEDRAEGACAGACCCcRDCACAAGFDRACCACDRACDCACAAGFDRACCACDRGGGRAAAAAGGGABRAAAAABCBRABCBRABCDDCACAAGFDRACCACDRACDCACAAGFDRACCACDRCCCCCRGACCCCDRGACCCCCaaaCCRaCdDCCRACCCCDCARACCCCCCCCCRAEGACAGAGEAGEAEGACAGAEDRAEGACAGACCCcRDCACAAGFDRACCACDRACDCACAAGFDRACCACDRGGGRAAAAAGGGABRAAAAABCBRABCBRABCDDCACAAGFDRACCACDRACDCACAAGFDRACCACDRACDCACAAGFDRACCACDRACDCACAAGFDRACCACDRACDCACAAGFDRACCACD",
+    "RCCCCDDFFEDCRCCCCDDFFEREFEEDCCRCFFEDCRFFEDCCaaBRCCCEGRGAGAAGRCEGRGAGAGRCEGRAAAAGGAGGFFDCRCCCCDDFFEDCRCCCCDDFFEREFEEDCCRCFFEDCRFFEDCCaaBRCCCEGRGAGAAGRCEGRGAGAGRCEGRAAAAGGAGGFFDCREFEEDCCRCFFEDCRFFEDCCaaBRCCCEGRGAGAAGRCEGRGAGAGRCEGRAAAAGGAGGFFDCRAACCDCRCEEECaRaCCCECaCRCEFECaRCECEEEdEdEdEdEdEECaCaRCEFECaCRCCEFECaC",
+    "RCCCCgaCCRCCCCCcCaFFRaaaagGgRgaCCagaGgaagGgCCCCgacCRCCCCCcCaFFRaaaagGgRgaCCagaRGgaagGgRCcddddcCagaCFaCcagGGGGFFGgRCCCCgaCCRCCCCCcCaFFRaaaagGgRgaCCagaGgaagGgCCCCgacCRCCCCCcCaFFRaaaagGgRgaCCagaRGgaagGgRCcddddcCagaCFaCcagGGGGFFGgdEffffEdcBcdgcdEcBaaaaggaBRCCCCgaCCRCCCCCcCaFFRaaaagGgRgaCCagaGgaagGgCCCCgacCRCCCCCcCaFFRaaaagGgRgaCCagaRGgaagGgRCcddddcCagaCFaCcagGGGGFFGgdEffffEdcBcdgcdEcBaaaaggaBEFGGGGFEDCDEADEFDCBBBBAABCEFGGGGFEDCDEADEFDCBBBBAABC",
+    "RCCCcCagCRgddgFdcCCcagGRFdCgGRFddCcdcCddCcdRggaCCCcCagCRgddgFdcCCcagGRFdCgGRFddCcdcCddCcdRggaCaCdCaCcCaggCaCcFdRgFddCCGFdCagCaRCCCcCagCRgddgFdcCCcagGRFdCgGRFddCcdcCddCcdRggaCaCRggFdgCRCFddCCGFdCagCaRCCCcCagCRgddgFdcCCcagGRFdCgGRFddCcdcCddCcdRggaCaCRggFdgg",
+    "RCCCdCCCCggGRCCCdCCCCggGRGGGGddRGGGDDCGGGdddCadDCaFRGGGGddRGGGDDCGGGdddCadDCaFRCaFRCCCdCCCCggGRCCCdCCCCggGRGGGGddRGGGDDCGGGdddCadDCaFRGGGGddRGGGDDCGGGdddCadDCaFCddddDDCDCDCDDDddddDCDCDDCBCCddddDCDCDCDCDDDdddFdddDRCddddDDCDCDCDDDddddDCDCDDCBCCddddDCDCDCDCDDDdddFdddDRGGGGddRGGGDDCGGGdddCadDCaFRGGGGddRGGGDDCGGGdddCadDCaF",
+    "RCCcCaRgFgFgaCCCCFgFgFaFCCcCaFgFgFgadCaCgdCCaCCdggFgFdggFgFdggFgFCRdggFgFdggFgFdggFgFCRCCcCaRgFgFgaCCCCFgFgFaFCCcCaFgFgFgadCaCgdCCaCCCCcCaFgFgFgadCaCgdCCaCCdggFgFdggFgFdggFgFCRdggFgFdggFgFdggFgFCRCCcCaRgFgFgaCCCCFgFgFaFCCcCaFgFgFgadCaCgdCCaCCCCcCaFgFgFgadCaCgdCCaCCdggFgFdggFgFdggFgFCRdggFgFdggFgFdggFgFC",
+    "RCCddFCRCddCRCddFGFdddddCRCCdddFCRCddCRCddGGFdFdRdFCaRaadddFCRCddCRaaddFGFdddddCRaadddGFRCdCdddCRaCdGGFdFdRCGaFdCCddFGFGRCCddFCCCaRGFdCaCCddFGFGRCddddgaGFGRdFFGCddCddFCRCdddCaRCddFGFdddddCRCCddFGRCddCRGFdGGFGFdRaaFdRGgaGRgGFGgGGFFddFGGFFdGFFdGRgaGRgaCCCCCCCCCCCCCdRCCddFGFGRCCddFCCCaRGFdCaCCddFGFGRCddddgaGFGRdFFGCdRCCddFGFGRCCddFCCCaRGFdCaCCddFGFGRCddddgaGFGRdFFGCdRGgaGRgGFGgGGFFddFGGFFdGFFdGRgaGRgaCCCCCCCCCCCCCddCddFCRCdddCaRCddFGFdddddCRCCddFGRCddCRGFdGGFGFdRaaFdRCCddFGFGRCCddFCCCaRGFdCaCCddFGFGRCddddgaGFGRdFFGCdRFdFFdFFGFdFdFdGFdFdFdFdFdFdFFFFdCRFdRFFdFRGFddRFdFFFdGFdCdaaFdRCddFCddFCddFCCddFGFGRCCddFCCCaRGFdCaCCddFGFGRCddddgaGFGRdFFGCdRCCddFGFGRCCddFCCCaRGFdCaCCddFGFGRCddddgaGFGRdFFGCd",
+    "RCCddddCddCdddddCdfffFFddccCCCaaAFacccaREaccaRgaCCCgaCCCgaCCCdFFGGddCDdRCDdffffFddccCCaaddcdcgadCdddCdCdFGGFdcFRGGagRCCddddCddCdddddCdfffFFddccCCCaaAFacccaREaccaRgaCCCgaCCCgaCCCdFFGGddCDdRCDdffffFddccCCaaddcdcgadCdddCdCdFGGFdcFRGGagRfddddEdcBaffgfEdccdEEdccdBadcaRGaDaRFdcFRGGagRCCddddCddCdddddCdfffFFddccCCCaaAFacccaREaccaRgaCCCgaCCCgaCCCdFFGGddCDdRCDdffffFddccCCaaddcdcgadCdddCdCdFGGFdcFRGGagRFdcFRGGag",
+    "RCDCCCDFRCCCCDFRDDDDDRDCCCDFRACGRAGFGARCDCCCDFRCCCCDFRDDDDDRDCCCDFRACGRAGFGARFFDDDDERCDDDDEERDEFRCDCCCDFRCCCCDFRDDDDDRDCCCDFRACGRAGFGARFFDDDDERCDDDDEERDEFRCDCCCDFRCCCCDFRDDDDDRDCCCDFRACGRAGFGARFFDDDDERCDDDDEERDEFRACGRAGFGARACGRAGFGARFFDDDDERCDDDDEERDEF",
+    "RCDEEDCRCDEEDCREEDDCCDEEDDCCDEEDDCCDAGREEDDCCDEEDDCCDEEDDCCAFEDCRGEGEGAEDEGFEDECCDEEDCRCDEEDCREEDDCCDEEDDCCDEEDDCCDAGREEDDCCDEEDDCCDEEDDCCAFEDCREEDDCCDEEDDCCDEEDDCCDAGREEDDCCDEEDDCCDEEDDCCAFEDCRGEGEGAEDEGFEDECCDEEDCRCDEEDCRCDEEDCRCDEEDCRCDEEDC",
+    "RCDFDCaCDCaGaRCDFDCaCDCaCaGaaGFDCaCDCaGaRaCDFDCaCDCaGaaCDFDaGCAFDDdaRaCDDCDaGCAFCCDCaCDDaAGGFDaGCAFDdaRDGAaAaAaAGAaRCDFDCaCDCaGaRCDFDCaCDCaCaGaaGFDCaCDCaGaRaCDFDCaCDCaGaaCDFDaGCAFDDdaRaCDDCDaGCAFCCDCaCDDaAGGFDaGCAFDdaRDGAaAaAaAGAaRDdFFFFFGFDDdFFFFFGFDdFFFFFGFDDDdFFFFFGFDDdFFFFFGFDDdFFFFFGFDdFFFFFGFDDDdFFFFFGFdDCaaaaaAAFDCDaRDCaGGGFFDFDDCDCDCaaRFdRAAAaFDaCDFGCaGCadDCaDdFDCaCDCaGaaCDFDaGCAFDDdaRaCDDCDaGCAFCCDCaCDDaAGGFDaGCAFDdaRDGAaAaAaAGAaRaaaaaaaAFDGAaaaaaAFGAaaaaaAFDGAaaaaaAFGAaaaaaAFDGAaaaaaAFGAaaaaaAFDFFDCaDCaDRDaGCAFDDdaRaCDDCDaGCAFCCDCaCDDaAGGFDaGCAFDdaRDGAaAaAaAGAaRDaGCAFDDda",
+    "RCDdFGFdDCDdDCRCDdFGFdDCDdFCRCDdFGgGRCDdFGgGCCCCCaGaFdFdFdCCCCCCaGaFdFdFdCCCRCDdFGFdDCDdDCRCDdFGFdDCDdFCRCDdFGgGRCDdFGgGRCCCCCaGaFdFdFdCCCCCCaGaFdFdFdCCCRAFDAFDAFGECGERAFDAFDAFGECGdaGdaGdFDaRdDCCCdddGGGCRdDCCCdddGGGCDRCCCCCaGaFdFdFdCCCCCCaGaFdFdFdCCCCCCaGaFdFdFdCDdRFGRGFGFGFGgGCCCCCaGaFdFdFdCaCCC",
+    "RCDdFdDCaCRCaCRCDdFdDaDCRCaCRCDdFdDCaCRCaCRCDdFdDaDCRCaCFEEFEFEFGaGGFEGERCBGERFGaGGFEGERFECGRAaGGGAFEGEECBEECBdRCdFdDCCdFdDCaERdCGaGaGaGCaGFddDCCGGaGaGaGCaGFEFERGCaGCaGFRGCaGFdDaCRCDdFdDCaCRCaCRCDdFdDaDCRCaCFEEFEFEFGaGGFEGERCBGERFGFGaGaCRCaGdFEfEfEFfGaaaaaCCDCDCDdDDRDCBEECBdRCdFdDCadFdDCaCRdCGaGaGaGCaGFddDCCGGaGaGaGCaGFEFERGCaGCaGFRGCaGFdDaCaFDCaAGFaFFDCaARaFDCaAGFaFFDCaARCEFEFEFGaGGFEGECBGERFGFGaGaCREfEfEFfGaaaaaCCDCDCDdDDRDCBEECBdRCdFdDCadFdDCaCRdCGaGaGaGCaGFddDCCGGaGaGaGCaGFEFERGCaGCaGFRGCaGFdDaCGaGaGaGCaGFddDCCGGaGaGaGCaGFEFERGCaGCaGFRGCaGFdDaCRGFdGFFdDRaGFFdFdRdDC",
+    "RCDddFDCaRCCDdCaaaFCCDdCdFDCDaCCDdCaFFFGFRdFGdFFFGFaRCDdCFGFaCdCGGFaCdCFFdDCaCdCdFDCaaFdRaCdCGGFaCdCaDdDCaCdCdFDCaaFddRCDddFDCaRCCDdCaaaFCCDdCdFDCDaCCDdCaFFFGFRdFGdFFFGFaRCDdCFGFaCdCGGFaCdCFFdDCaCdCdFDCaaFdRaCdCGGFaCdCaDdDCaCdCdFDCaaFddRaCdCGGFaCdCFFdDCaCdCdFDCaaFdRaCdCGGFaCdCaDdDCaCdCdFDCaaFddRCDddFDCaRCCDdCaaaFCCDdCdFDCDaCCDdCaFFFGFRdFGdFFFGFaRCDdCFGFaCdCGGFaCdCFFdDCaCdCdFDCaaFdRaCdCGGFaCdCaDdDCaCdCdFDCaaFddRaCdCGGFaCdCFFdDCaCdCdFDCaaFdRaCdCGGFaCdCaDdDCaCdCdFDCaaFddRaCdCGGFaCdCFFdDCaCdCdFDCaaFdRaCdCGGFaCdCaDdDCaCdCdFDCaaFdd",
+    "RCEAGGACBAGERDEGEgEBCARDEDCERCEAGGACBAGERDEGEgEBCARDEDCERCCCCCCCBBBAABBBGEGEGBAAAAAAGAGFFRAGEGREGRAGGACBAGERDEGEgEBCARDEDCERCBAAGREDCAGEGEFGEDCAGEGEDCEREDCRE",
+    "RCEGEGAGREGAGEGGEFEDRCDEDCCEGEGAGREGAGEGGEFEDRCDEDCCEGEGAGREGAGEGGEFEDRCDEDCCEGEGAGREGAGEGGEFEDRCDEDCCEGEGAGREGAGEGGEFEDRCDEDCCEGEGAGREGAGEGGEFEDRCDEDCCEGEGAGREGAGEGGEFEDRCDEDC",
+    "RCFDDDCCFDDDCCFDDCCCFFDDCFDDDAGFAAGAFAACAFAFFGDFFAGAFGAADFFDFRFDGDDDCDFDDDCDFFDFDFDDDCDFFRCFDDDCCFDDDCCFDDCCCFFDDCFDDDAGFAAGAFAACAFAFFGDFFAGAFGAADFFDFRFDGDDDCDFDDDCDFFDFDFDDDCDFFRCFDDDCCFDDDCCFDDCCCFFDDCFDDDAGFAAGAFAACAFAFFGDFFAGAFGAADFFDFRFDGDDDCDFDDDCDFFDFDFDDDCDFF",
+    "RCFFEEFEEDRCAAGGAFFRCFFEEFEEDRCAAGGAFFRDaaAAaAAGRaaAAaAGRFGFACAAGGAGGFRFGFACAAGGAGGFRaaaaCCGFCAGRFFFFFAGFEFRCFFEEFEEDRCAAGGAFFRCFFEEFEEDRCAAGGAFFRDaaAAaAAGRaaAAaAGRFGFACAAGGAGGFRFGFACAAGGAGGFRaaaaCCGFCAGRFFFFFAGFEFRDaaAAaAAGRaaAAaAGRDaaAAaAAGRaaAAaAGRFGFACAAGGAGGFRFGFACAAGGAGGFRaaaaCCGFCAGRFFFFFAGFEF",
+    "RCFGFDFDFCCFGFFDFDFCCFGAGGGFFRCFGAGGFGRACCCCCACRCCCDCCCARAAGGGFFDFGCCCCCCCDRCAAaARaaggggaRCCDCRCFGFFFDFCRCFGFFDFDFCRCFGAGGGFFRCAAAGGGFGRACDCCACADCDEFEDCDRAAGGFGRCFGGFRCFGFDFDFCCFGFFDFDFCCFGAGGGFFRCFGAGGFGRACCCCCACRCCCDCCCARAAGGGFFDFGCCCCCCCDRCAAaARaaggggaRCCDCRCFGFFFDFCRCFGFFDFDFCRCFGAGGGFFRCAAAGGGFGRACDCCACADCDEFEDCDRAAGGFGRCFGGFAAAAAAARADCCADCFRGAAARGAAAFGAGFRACCCACDRCDdCCACGFRCCCCCCCRCFFCRCFGFFFDFCRCFGFFDFDFCRCFGAGGGFFRCAAAGGGFGRACDCCACADCDEFEDCDRAAGGFGRCFGGFRDGAGGGEGDRDGAGGEGEGDRDGABAAAGGRDBBBAAAGARBDEDDBDBEDEfGfEDERBBAAGARDGAAG",
+    "RCFRFCCaaagGgagCFRFCCaaagGdGdCRCFRFCaCaagGgacCFRFCCaagGdgaCcCRCdFCdCdCFRgGGdgaCcCRdFRCcdGdagRgGFGCdFRCFRFCCaaagGgagCFRFCCaaagGdGdCRCFRFCaCaagGgacCFRFCCaagGdgaCcCRCdFCdCdCFRgGGdgaCcCRdFRCcdGdagRgGFGCdFRFFdcRGddFddCCcdRggFFRGdFdRCdFdFagRgFFdcRGddCFdFagdCRCCcCaCagRFgag",
+    "RCGFCdCCdGFCdCCdFaGRCdGFFdCRCGFCdCCdFaGRCdFFRGddFFDCaRCdGFFdCdCaCadDCdDCaGaaGaaaRdDCRaaCaaCGFdRdDCaGaaGaaaRCaGCaGCaGCGCGFCdCCdGFCdCCdFaGRCdGFFdCRCGFCdCCdFaGRCdFFRGddFFDCaRCdGFFdCdCaCadDCdDCaGaaGaaaRdDCRaaCaaCGFdRdDCaGaaGaaaRCaGCaGCaGCGRaaaaaaCRAGGFGRFFDRCAGFRggggggaRGFFdFRdaRaaadRCRdDCdDCaGaaGaaaRdDCRaaCaaCGFdRdDCaGaaGaaaRCaGCaGCaGCGRdDCdDCaGaaGaaaRdDCRaaCaaCGFdRdDCaGaaGaaaRCaGCaGCaGCGRdDCdDCaGaaGaaaRdDCRaaCaaCGFdRdDCaGaaGaaaRCaGCaGCaGCG",
+    "RCaCagFFFFaCaCagCaCCCagaCaCagCCagFFRCaCagFFFFaCaCagCaCCCagaCaCagCCagFFRCaCagFFFFaCaCagCaCCCagaCaCagCCagFFRCaCagFFFFaCaCagCaCCCagaCaCagCCagFFRCCFggFCCFggFCCFggFgaCFggFCCFggFCCFggFCCFggFgaCFggFCaCagFFFFaCaCagCaCCCagaCaCagCCagFF",
+    "RCaaGGFFdFddRCaaGGFGaaRdCaaGGFFdFddCdFdFCDdRCaaGGFFdFddRCaaGGFGaaRdCaaGGFFdFddCdFdFCDdRCCCBCdDaaGgGgGgGgCaGGaddDdDdGFdCaCdRCaaGGFFdFddRCaaGGFGaaRdCaaGGFFdFddCdFdFCDdRCCCBCdDaaGgGgGgGgCaGGaddDdDdGFdCaCdRCaaGGFFdFddRCaaGGFGaaRdCaaGGFFdFddCdFdFCDdRCaGFdFGFdRGaaGGaCaCdCaCaCaGdFddRGaaGGaCa",
+    "RCaaGaGaGRCCaaaGRdCCaaGFdCfFFddGFdFdCdRCaffFdFddCdRGFddRaGgGGFddRGaaCGFdFFdRGdFFdRCaaGaGaGRCCaaaGRdCCaaGFdCfFFddGFdFdCdRGFddRFdGCdRGaaCGFdfFdRGdFFdRCaaGaGaGRCCaaaGRdCCaaGFdCfFFddGFdFdCdRCaffFdFddCdRGFddRFdGCdRGaaCGFdfFdRGdFFdRGFddRFdGCdRGaaCGFdfFdRGdFFdRFdDDRFddDDRFdDDRFddDDRGFddRFdGCdRGaaCGFdfFdRGdFFdRGFddRFdGCdRGaaCGFdfFdRGdFFdRGFddRFdGCdRGaaCGFdfFdRGdFFdRGFddRFdGCdRGaaCGFdfFdRGdFFd",
+    "RCaffGfGDEGEEGFEFFRGAGFEFGAEFEDCCaffGfGDEGEEGFEFFRGAGFEFGAEFEDCRCCCdFdCdCaRddGFdCCRCCCdFdCdCaRddGFdCGRGCCDCaagGGgGGFGRGEFGFEEFEDRCCRGEFGFEEFEDRCCRCaffGfGDEGEEGFEFFRGAGFEFGAEFEDCCaffGfGDEGEEGFEFFRGAGFEFGAEFEDCRCCCdFdCdCaRddGFdCCRCCCdFdCdCaRddGFdCGRGCCDCaagGGgGGFGRGEFGFEEFEDRCCRGEFGFEEFEDRCCRCCCdFdCdCaRddGFdCCRCCCdFdCdCaRddGFdCGRGCCDCaagGGgGGFGRGEFGFEEFEDRCCRGEFGFEEFEDRCC",
+    "RCcBagfFfagfFagfFdDdfFaaacBBBBCdccdFfgaagfadgRCcBagfFfagfFagfFdDdfFaaacBBBBCdcdFfgacagfdcRccafcRccacafRBCaAGFEFAGFEAGFEDcDFEAAACaAAABDCCFGFGADAGFADGRBCaAGFEFAGFEAGFEDcDFEAAACaAAABDCEFGAaCAGFDCRCCDAGFDCRCCACCF",
+    "RCcCaggRCcCaggRggCcgggcCaagCgdRCcCaggRCcCaggRggCcgggcCaagCgdRgCdCFRFFdagCRgFggFgFRdaafFddRCcCaggRCcCaggRggCcgggcCaagCgdRgggffffgfccfffdcfdffdcfffffffgdccfdfdcfdffdcffdfcfcgRgCdCFRFFdagCRgFggFgFRdaafFddRCcCaggRCcCaggRggCcgggcCaagCgdRggCcgggcCaagCgdRCcCaggRCcCaggRCcCaggRCcCaggRCcCaggRCcCaggRCcCaggRCcdcCgRCcCagg",
+    "RCdFdCagagRgFdCdRFdfFdRCdFdCdfFdRgFdggFgFCgaRCaCcaCdddcddCcCcdccdCaCcCdddcdCRaCcCcdRggaCCCCagCdRggaCCaRgCCgagFRFCCCgagFgaaCCCCaRCdRggaCCagCCCCgagRFFgadCCRagFRCdFdCagagRgFdCdRFdfFdRCdFdCdfFdRgFdggFgFCgaRCaCcaCdddcddCcCcdRCaCcCdddcdCRcCcdRgaCCCCagCdRggaCCaRgCCgagFRFCCCgagFgaaCCCCaRCdRggaCCagCCCCgagRFFgadFggaCCaggaCCCCagCdRggaCCaRgCCgagFRFCCCgagFgaaCCCCaRCdRggaCCagCCCCgagRFFgadCCRagF",
+    "RCdddFddCddddddggFdCgRcdaggRddFGFdRCddRFdddCCdddddgggFdagggRddFGFdFRGGGddCddFCRCGGdFddddFCgRGGGddRCddFCRddFgaggFddFgcCgaggaCCCCaCagRgCaggFFgggaaCaggRgaCCCCaCagRgCaggFFgggaaCaggRCdddFddCddddddggFdCgRcdaggRddFGFdRCddRFdddCCdddddgggFdagggRddFGFdFRGGGddCddFCRCGGdFddddFCgRGGGddRCddFCRddFgaggFddFgcCgaggaCCCCaCagRgCaggFFgggaaCaggRgaCCCCaCagRgCaggFFgggaaCaggRgaCCCCaCagRgCaggFFgggaaCaggRgaCCCCaCagRgCaggFFgggaaCagg"
+  ],
+  "vocab": [
+    "\n",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "R",
+    "a",
+    "c",
+    "d",
+    "f",
+    "g"
+  ],
+  "val_tokens": 68360,
+  "models": {
+    "original/baseline": {
+      "config": {
+        "name": "baseline",
+        "n_embd": 384,
+        "n_head": 6,
+        "n_layer": 6,
+        "dropout": 0.2,
+        "learning_rate": 0.0003,
+        "activation": "relu",
+        "seed": 1337,
+        "batch_size": 64,
+        "block_size": 256,
+        "max_iters": 5000,
+        "eval_interval": 250,
+        "eval_iters": 100
+      },
+      "parameters": 10749710,
+      "train_tokens": 641795,
+      "best_step": 2250,
+      "log": [
+        {
+          "step": 0,
+          "train": 2.695161819458008,
+          "val": 2.69305419921875,
+          "seconds": 14.6
+        },
+        {
+          "step": 250,
+          "train": 1.723158836364746,
+          "val": 1.7664844989776611,
+          "seconds": 89.6
+        },
+        {
+          "step": 500,
+          "train": 1.664495825767517,
+          "val": 1.7233340740203857,
+          "seconds": 167.9
+        },
+        {
+          "step": 750,
+          "train": 1.4483927488327026,
+          "val": 1.4969878196716309,
+          "seconds": 245.9
+        },
+        {
+          "step": 1000,
+          "train": 1.301761269569397,
+          "val": 1.3452272415161133,
+          "seconds": 323.7
+        },
+        {
+          "step": 1250,
+          "train": 1.2001879215240479,
+          "val": 1.2409780025482178,
+          "seconds": 401.5
+        },
+        {
+          "step": 1500,
+          "train": 1.1534497737884521,
+          "val": 1.18069326877594,
+          "seconds": 479.1
+        },
+        {
+          "step": 1750,
+          "train": 1.1092027425765991,
+          "val": 1.1651371717453003,
+          "seconds": 556.5
+        },
+        {
+          "step": 2000,
+          "train": 1.0628052949905396,
+          "val": 1.1425431966781616,
+          "seconds": 634.1
+        },
+        {
+          "step": 2250,
+          "train": 1.0339242219924927,
+          "val": 1.1374919414520264,
+          "seconds": 711.6
+        },
+        {
+          "step": 2500,
+          "train": 1.0027827024459839,
+          "val": 1.1536542177200317,
+          "seconds": 789.3
+        },
+        {
+          "step": 2750,
+          "train": 0.9606282711029053,
+          "val": 1.1534734964370728,
+          "seconds": 866.7
+        },
+        {
+          "step": 3000,
+          "train": 0.9163191914558411,
+          "val": 1.1760783195495605,
+          "seconds": 944.5
+        },
+        {
+          "step": 3250,
+          "train": 0.8626174926757812,
+          "val": 1.1942667961120605,
+          "seconds": 1022.1
+        },
+        {
+          "step": 3500,
+          "train": 0.8138870000839233,
+          "val": 1.2457107305526733,
+          "seconds": 1099.5
+        },
+        {
+          "step": 3750,
+          "train": 0.7597318291664124,
+          "val": 1.26487398147583,
+          "seconds": 1177.4
+        },
+        {
+          "step": 4000,
+          "train": 0.7004042267799377,
+          "val": 1.3139519691467285,
+          "seconds": 1255.1
+        },
+        {
+          "step": 4250,
+          "train": 0.6376804113388062,
+          "val": 1.3623723983764648,
+          "seconds": 1332.6
+        },
+        {
+          "step": 4500,
+          "train": 0.5895448327064514,
+          "val": 1.403649926185608,
+          "seconds": 1409.9
+        },
+        {
+          "step": 4750,
+          "train": 0.535646915435791,
+          "val": 1.459867000579834,
+          "seconds": 1487.3
+        },
+        {
+          "step": 4999,
+          "train": 0.48788025975227356,
+          "val": 1.5305029153823853,
+          "seconds": 1564.3
+        }
+      ]
+    },
+    "original/extended": {
+      "config": {
+        "name": "extended",
+        "n_embd": 512,
+        "n_head": 8,
+        "n_layer": 8,
+        "dropout": 0.3,
+        "learning_rate": 0.0002,
+        "activation": "gelu",
+        "seed": 42,
+        "batch_size": 64,
+        "block_size": 256,
+        "max_iters": 5000,
+        "eval_interval": 250,
+        "eval_iters": 100
+      },
+      "parameters": 25353230,
+      "train_tokens": 641795,
+      "best_step": 3000,
+      "log": [
+        {
+          "step": 0,
+          "train": 2.6726293563842773,
+          "val": 2.675983190536499,
+          "seconds": 32.4
+        },
+        {
+          "step": 250,
+          "train": 1.7351469993591309,
+          "val": 1.7763575315475464,
+          "seconds": 197.2
+        },
+        {
+          "step": 500,
+          "train": 1.6958131790161133,
+          "val": 1.7463369369506836,
+          "seconds": 361.8
+        },
+        {
+          "step": 750,
+          "train": 1.6499143838882446,
+          "val": 1.7101643085479736,
+          "seconds": 526.5
+        },
+        {
+          "step": 1000,
+          "train": 1.498975396156311,
+          "val": 1.557245135307312,
+          "seconds": 691.0
+        },
+        {
+          "step": 1250,
+          "train": 1.3368185758590698,
+          "val": 1.3717514276504517,
+          "seconds": 856.1
+        },
+        {
+          "step": 1500,
+          "train": 1.2334892749786377,
+          "val": 1.2558751106262207,
+          "seconds": 1020.9
+        },
+        {
+          "step": 1750,
+          "train": 1.155785322189331,
+          "val": 1.1707673072814941,
+          "seconds": 1185.9
+        },
+        {
+          "step": 2000,
+          "train": 1.118829369544983,
+          "val": 1.1440013647079468,
+          "seconds": 1350.5
+        },
+        {
+          "step": 2250,
+          "train": 1.0801315307617188,
+          "val": 1.1241694688796997,
+          "seconds": 1515.7
+        },
+        {
+          "step": 2500,
+          "train": 1.0565825700759888,
+          "val": 1.1203455924987793,
+          "seconds": 1680.6
+        },
+        {
+          "step": 2750,
+          "train": 1.0271495580673218,
+          "val": 1.1165629625320435,
+          "seconds": 1846.1
+        },
+        {
+          "step": 3000,
+          "train": 1.0024513006210327,
+          "val": 1.1155304908752441,
+          "seconds": 2011.1
+        },
+        {
+          "step": 3250,
+          "train": 0.9735142588615417,
+          "val": 1.1293647289276123,
+          "seconds": 2176.0
+        },
+        {
+          "step": 3500,
+          "train": 0.949587881565094,
+          "val": 1.1502289772033691,
+          "seconds": 2340.8
+        },
+        {
+          "step": 3750,
+          "train": 0.8910173177719116,
+          "val": 1.1704738140106201,
+          "seconds": 2506.0
+        },
+        {
+          "step": 4000,
+          "train": 0.8385798931121826,
+          "val": 1.2009276151657104,
+          "seconds": 2671.6
+        },
+        {
+          "step": 4250,
+          "train": 0.7772276401519775,
+          "val": 1.240692138671875,
+          "seconds": 2836.8
+        },
+        {
+          "step": 4500,
+          "train": 0.7100852131843567,
+          "val": 1.2836602926254272,
+          "seconds": 3002.4
+        },
+        {
+          "step": 4750,
+          "train": 0.6355791687965393,
+          "val": 1.3347705602645874,
+          "seconds": 3167.5
+        },
+        {
+          "step": 4999,
+          "train": 0.5683538913726807,
+          "val": 1.4355285167694092,
+          "seconds": 3332.4
+        }
+      ]
+    },
+    "12keys/baseline": {
+      "config": {
+        "name": "baseline",
+        "n_embd": 384,
+        "n_head": 6,
+        "n_layer": 6,
+        "dropout": 0.2,
+        "learning_rate": 0.0003,
+        "activation": "relu",
+        "seed": 1337,
+        "batch_size": 64,
+        "block_size": 256,
+        "max_iters": 5000,
+        "eval_interval": 250,
+        "eval_iters": 100
+      },
+      "parameters": 10749710,
+      "train_tokens": 1540308,
+      "best_step": 3750,
+      "log": [
+        {
+          "step": 0,
+          "train": 2.6972239017486572,
+          "val": 2.69305419921875,
+          "seconds": 15.2
+        },
+        {
+          "step": 250,
+          "train": 1.7129809856414795,
+          "val": 1.7804254293441772,
+          "seconds": 93.2
+        },
+        {
+          "step": 500,
+          "train": 1.6843056678771973,
+          "val": 1.7488250732421875,
+          "seconds": 170.8
+        },
+        {
+          "step": 750,
+          "train": 1.5780786275863647,
+          "val": 1.640411376953125,
+          "seconds": 248.7
+        },
+        {
+          "step": 1000,
+          "train": 1.3518071174621582,
+          "val": 1.4067983627319336,
+          "seconds": 326.4
+        },
+        {
+          "step": 1250,
+          "train": 1.2125343084335327,
+          "val": 1.3015626668930054,
+          "seconds": 404.0
+        },
+        {
+          "step": 1500,
+          "train": 1.1265724897384644,
+          "val": 1.227947473526001,
+          "seconds": 481.7
+        },
+        {
+          "step": 1750,
+          "train": 1.074438214302063,
+          "val": 1.1819157600402832,
+          "seconds": 559.3
+        },
+        {
+          "step": 2000,
+          "train": 1.027308464050293,
+          "val": 1.1399314403533936,
+          "seconds": 636.8
+        },
+        {
+          "step": 2250,
+          "train": 1.0053911209106445,
+          "val": 1.1235655546188354,
+          "seconds": 714.4
+        },
+        {
+          "step": 2500,
+          "train": 0.9913021922111511,
+          "val": 1.1224116086959839,
+          "seconds": 792.0
+        },
+        {
+          "step": 2750,
+          "train": 0.9778088927268982,
+          "val": 1.103405475616455,
+          "seconds": 869.3
+        },
+        {
+          "step": 3000,
+          "train": 0.9579136371612549,
+          "val": 1.0902966260910034,
+          "seconds": 946.5
+        },
+        {
+          "step": 3250,
+          "train": 0.9594830274581909,
+          "val": 1.100948452949524,
+          "seconds": 1023.7
+        },
+        {
+          "step": 3500,
+          "train": 0.9431038498878479,
+          "val": 1.100571632385254,
+          "seconds": 1101.3
+        },
+        {
+          "step": 3750,
+          "train": 0.9283000826835632,
+          "val": 1.0863193273544312,
+          "seconds": 1178.6
+        },
+        {
+          "step": 4000,
+          "train": 0.9290235638618469,
+          "val": 1.09538996219635,
+          "seconds": 1256.1
+        },
+        {
+          "step": 4250,
+          "train": 0.908494770526886,
+          "val": 1.0884613990783691,
+          "seconds": 1333.6
+        },
+        {
+          "step": 4500,
+          "train": 0.9126646518707275,
+          "val": 1.0903675556182861,
+          "seconds": 1411.0
+        },
+        {
+          "step": 4750,
+          "train": 0.8922382593154907,
+          "val": 1.0955477952957153,
+          "seconds": 1488.5
+        },
+        {
+          "step": 4999,
+          "train": 0.8750979900360107,
+          "val": 1.102110505104065,
+          "seconds": 1565.4
+        }
+      ]
+    },
+    "12keys/extended": {
+      "config": {
+        "name": "extended",
+        "n_embd": 512,
+        "n_head": 8,
+        "n_layer": 8,
+        "dropout": 0.3,
+        "learning_rate": 0.0002,
+        "activation": "gelu",
+        "seed": 42,
+        "batch_size": 64,
+        "block_size": 256,
+        "max_iters": 5000,
+        "eval_interval": 250,
+        "eval_iters": 100
+      },
+      "parameters": 25353230,
+      "train_tokens": 1540308,
+      "best_step": 4750,
+      "log": [
+        {
+          "step": 0,
+          "train": 2.689638137817383,
+          "val": 2.675983190536499,
+          "seconds": 32.4
+        },
+        {
+          "step": 250,
+          "train": 1.7380787134170532,
+          "val": 1.7973871231079102,
+          "seconds": 197.0
+        },
+        {
+          "step": 500,
+          "train": 1.6990644931793213,
+          "val": 1.756466269493103,
+          "seconds": 361.7
+        },
+        {
+          "step": 750,
+          "train": 1.6724233627319336,
+          "val": 1.7337700128555298,
+          "seconds": 526.2
+        },
+        {
+          "step": 1000,
+          "train": 1.594356656074524,
+          "val": 1.6616290807724,
+          "seconds": 691.0
+        },
+        {
+          "step": 1250,
+          "train": 1.3713210821151733,
+          "val": 1.4306946992874146,
+          "seconds": 855.6
+        },
+        {
+          "step": 1500,
+          "train": 1.203130841255188,
+          "val": 1.2823073863983154,
+          "seconds": 1020.3
+        },
+        {
+          "step": 1750,
+          "train": 1.1123948097229004,
+          "val": 1.2019362449645996,
+          "seconds": 1185.3
+        },
+        {
+          "step": 2000,
+          "train": 1.042371153831482,
+          "val": 1.1488654613494873,
+          "seconds": 1350.2
+        },
+        {
+          "step": 2250,
+          "train": 1.026021122932434,
+          "val": 1.1397625207901,
+          "seconds": 1514.9
+        },
+        {
+          "step": 2500,
+          "train": 1.0008760690689087,
+          "val": 1.1171982288360596,
+          "seconds": 1680.0
+        },
+        {
+          "step": 2750,
+          "train": 0.9899999499320984,
+          "val": 1.1037324666976929,
+          "seconds": 1845.5
+        },
+        {
+          "step": 3000,
+          "train": 0.9788047671318054,
+          "val": 1.0943083763122559,
+          "seconds": 2010.1
+        },
+        {
+          "step": 3250,
+          "train": 0.9621759057044983,
+          "val": 1.0921810865402222,
+          "seconds": 2174.9
+        },
+        {
+          "step": 3500,
+          "train": 0.9561663866043091,
+          "val": 1.0834345817565918,
+          "seconds": 2340.4
+        },
+        {
+          "step": 3750,
+          "train": 0.9452580809593201,
+          "val": 1.0907773971557617,
+          "seconds": 2504.9
+        },
+        {
+          "step": 4000,
+          "train": 0.9338809847831726,
+          "val": 1.0934741497039795,
+          "seconds": 2669.9
+        },
+        {
+          "step": 4250,
+          "train": 0.9274477958679199,
+          "val": 1.0815163850784302,
+          "seconds": 2835.1
+        },
+        {
+          "step": 4500,
+          "train": 0.9161193370819092,
+          "val": 1.0817543268203735,
+          "seconds": 3000.6
+        },
+        {
+          "step": 4750,
+          "train": 0.9152693152427673,
+          "val": 1.0774009227752686,
+          "seconds": 3166.5
+        },
+        {
+          "step": 4999,
+          "train": 0.9038216471672058,
+          "val": 1.0904808044433594,
+          "seconds": 3330.6
+        }
+      ]
+    }
+  }
+}

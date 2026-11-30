@@ -1,0 +1,290 @@
+[
+  {
+    "model": "baseline",
+    "temperature": 0.7,
+    "index": 0,
+    "tokens": "RDEfDDEffGfRDEffGfDEffGfDEffGfDEffGfRDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffGfDEffG"
+  },
+  {
+    "model": "baseline",
+    "temperature": 0.7,
+    "index": 1,
+    "tokens": "BABAccBAfRABABABABcDcBREfEfEfABfEfAfEEfEfAfEEfEfAfEfEfAfEfEfEfAfEEfAfEEfEfAfEfEfAfEfEfAfEEfAfEEfAAfEEfAfEfEfAfEEfAfEfEfAfEEfAfEfEfAfEfEfAfEccAccccccccDccccccDccccccccDccccccccccccccccccccccccccccccccccccccccccDcccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccRcccccccccRffffffffffffffffffffffffRAAAfARAAfARAAfAcccAffccAABBAAggffffffffffffffffffRAAAfARAAfAcccAffccAABBAAggffcccccccccccccccccccccccccccccccDccccccccccDccccccccccDccccccccccccccccccccccccRccccccRccccccccccRffffffffffffffffffffffffffffffffffRAAAfARAAfAcccAffccAABBAAggfffffffffffffffffRAAAfARAAf"
+  },
+  {
+    "model": "baseline",
+    "temperature": 0.7,
+    "index": 2,
+    "tokens": "RcfgacgfdggfcdfdagfdcRcfgacgfdggfcdfdagfdcagfdagfdcRcfgacgfdagfdcagfdagfdcagfdagfdcagfdagfdcRcfgacgfdagfdc"
+  },
+  {
+    "model": "baseline",
+    "temperature": 0.7,
+    "index": 3,
+    "tokens": "FFcaFRFDCDaaFRFDCaaaFGFCCCCDCaCaCaaCDaGaRDDDDCCCaaFDDDDDDDDCDDDDDDDCaaRFFFFFFDCaaaFFFFFFFDCaaaaaFFFFFDCaaaFFFFFDCaaaaaFFFFFDDCaaaFFFFFFDDCaaaaaaaFFFFFDDCaaaaaaaFFFFFFDCaaaaFFFFFDDCaaaaaaaFFFFFDDCaaaaaaFFFFFDCaaaaaFFFFFDDCaaaaaaFFFFFDDCaaaaaaaaFFFFFDCaaaaaFFFFFDCaaaaaaaFFFFFDCaaaaaaFFFFFDDCaaaaaaaaaFFFFFDCaaaaaaaaFFFFFFDDCaaaaaaaaFFFFFDDCaaaaaaaaFFFFFDDCaaaaaaaaFFFFDCaaaaaaaaaaaFFFFDDCaaaaaaFFFFFDCaaaaaaFFFFDCaaaaaaaaFFFFaDCaaaaaaaaaaaaFFFFDCaaaaaaaaaaaFFFFDCaaaaaaaaaaaaaFFFFFDCaaaaaaaaaaaFFFFDCaaaaaaaaaaFFFFDCaaaaaaaaaaaFFFFDCaaaaaaaaaaFFFFFDCaaaaaaaaaFFFFFDCaaaaaaaaaaFFFFaDCaaaaaaaaaaaaaFFFDC"
+  },
+  {
+    "model": "baseline",
+    "temperature": 0.7,
+    "index": 4,
+    "tokens": "RRdffdffdRBdEdBRBdccBRBdfBfRdfffdfRBdfRBdfRBdfRBdfgfAfdRBdfRBdfRBdfRBdfRBdfRBdfRBdfRBdfRBdfRBdfgfAfdRBdfRBdfRBdfRBdfRBdfRBdfRBdfRBdfRBdfRBdfRBdfRBdfRBdfRBdfgfAfdRBdfRBdfRBdfRBdfRBdfRBdfRBdfRBdfRBdfRBdfRBdfRBdfRBdfRBdfgfAfd"
+  },
+  {
+    "model": "baseline",
+    "temperature": 0.7,
+    "index": 5,
+    "tokens": "RDdFdDdFdDaRdDCRaGaGaGRFGaGaaGaaaGaCaGRaaaGaRDDDGFRDDCaaGRaGDDDGFdCaGRaGDDDGFRDDCaaGRaGDDDGFdCaGRaGDDDGFdCaGRaGDDDGFdCaG"
+  },
+  {
+    "model": "baseline",
+    "temperature": 0.9,
+    "index": 0,
+    "tokens": "RgGGGECaCaGFaGGECaaaaaBRBBBBBCCRCCCRCCCCRCCRCGGGEGEGERGEREEEEEGGRDDDEEDEDRCDDDEDEFEEDRCGGGGGGABRBBBBCCRCCCCRCCCCCCCCCCCCCCCCRCCCCRCCCCRBBCCCGABBCCBBCCBCCBRBCCBBCCGABBCCBBCCBCCB"
+  },
+  {
+    "model": "baseline",
+    "temperature": 0.9,
+    "index": 1,
+    "tokens": "RgaCcCcCcCcCcaCcCcCcCcCcCcaCcCcCcCcCcaCcCcCcCcaCcCcCcCcdcCcCcCcaAFcaFcFFFFFFFFFFFFFFaFcFFccCcdcCaRcdFFcccCcdcCaRFFFFFFFFFddddccccRFFFccFFFdcCaaaaFFFFFFFFFdcCcdcaRaccFFccFFdcCcdcaRcdFFcccCcdcCcCcaCcCcCcaCcCcCcdcCcCcaCcCcCcCcdcEFcRffGgAgAgAaRgAaRgAaRgAaRcFFFccFFfFFFFfFfFfcRcdFAaRcdFfgAaRgAaRgAaRgAaRcccccaFcdAAaRaFgFccccacacaFFfaagggRAAccccAaFgFdcRccggaRgcddddacaFFdFcccagAaRgAaRcdFfgAaRcdFfgAaRgAaRcdFfgAaRgAaRcdFfgAaRcdFfgAaRgAaRcdFfgAaRcdFfgAaRcdFfgAaRcdFfgAaRgAaRcdFfgAaRcdFfgAaRgAaRcdFfgAaRgAaRcdFfgAa"
+  },
+  {
+    "model": "baseline",
+    "temperature": 0.9,
+    "index": 2,
+    "tokens": "FfFfFFdRccdFfFfFFdcFddcFdFfFddRccdFfFfFFdRccaagaccccddFFRFfgaccagfcacRccccagfddddddFFFFdcdcdFRccaagacccccdddcddFFRFfgaccagfgfRcacagfgfRfgfacRcgfcccagffRagfgfRafgffRagfgfRafgff"
+  },
+  {
+    "model": "baseline",
+    "temperature": 0.9,
+    "index": 3,
+    "tokens": "RgagRgagFcRBgRgagcFRcccBaRccBBBBaaBBRgfgccccBBdfdfcBBRfccccdRdffdfRBaBgRgagcFRcccBaRccBBBBaaBBRgfgBffccccdcBBdfdfcBBRfccccdRdffdfRBaBgRgagcFRcccBaRccBBBBaaBBRgfgBffccccdRdffdfRBaBgRgagcFRcccBaRccBBBBaaBBRgfgBffccccdcBBdfdfcBBRfccccdRdffdfRBaBgRgagcFRcccBaRccBBBBaaBBRgfgBffccccdcBBBdfdfcBBRfccccdRdffdfRBaBgRgagcFRcccBaRccBBBBaaBBRgfgBffccccdcBBdfdfcBBRfccccdcBBdfdfcBBRfccccdcBBBdfdfcBBRfccccdcBBBdfdfcBBRfccccdcBBBdfdfcBBRfccccdcBBBdfdfcBBRfccccdcBBBBdfdfcBBRfccccdcBBBBdfgfcBfffccccdcBBBBdfgBBBBcBBcBcccdcBBdfdfcBBRfcBBRBcBBRffBBRffBBRffBBRffRffffRdddddffffggggfdfffffgggggfdfffffgBcccdcBBBBccccdc"
+  },
+  {
+    "model": "baseline",
+    "temperature": 0.9,
+    "index": 4,
+    "tokens": "cCRgggdggggCRCcccccCRccccCCaadCRggagCRCcccccCCaadCRggagCRCccccCCaadCRggaggCCCCagaggaggaggaggaggggggaggggggggggaggggagggggggaggggggggggaRGGGGGGFFgFcCCRCCCRgggdgggggagggggagggggagggggggaggggggggaggggggagggggggaggggggggggggagggaggggggggaggagggggggggggggagggggagggggagggggagaggggaggggggagagggggagagCaCCaCCCCaCaCaCCCCCCCCCCaaaaaaaaaaaggFCaaaaaaFFFFCaFCaFCaFCaaRFFFFFFFFFggFFggFFFFFFFFFFFFFFFFFFFFFFCRggggggggggggggggggggggggFFFRgggggggFFFRgggggggFFFFFFFFFFFFFFFFFFFFFFFFFFFFFCagggFFFFFFFFFFFFFFFFFFFFCRgggggggggggFFF"
+  },
+  {
+    "model": "baseline",
+    "temperature": 0.9,
+    "index": 5,
+    "tokens": "EAAAABBDDBDBDBDDRDBDBERAAAABBDDBDBDDDDDBDDDDDDBDDDDDDDBDDRAAAABBAAABBAAAAAAAAAfffDBAAAAAAAAABBAAAAAAAAAAfffDBAAAAAAAAAff"
+  },
+  {
+    "model": "baseline",
+    "temperature": 1.0,
+    "index": 0,
+    "tokens": "REGABGEABFBCGACBREDEDCEGABAGAARBDEGABRfDfDABDfABCBAGGCBAGABRfDfGDABDfABCBAGGGAAAGfGfDDDDDAAAAAAGfEDEDBRABDfABDfABCBAGGGAAAGfGfDDDAAAAAAAAGfEDEDBRAAAAGfEDEDBRDAAAAGfEDEDBADBDDBDBEDRfEDED"
+  },
+  {
+    "model": "baseline",
+    "temperature": 1.0,
+    "index": 1,
+    "tokens": "ERaBBRBBBRBBBRBBBRddfRBBBRdccRdfRddfBBRffffEdffffEdfffffEdfffffEdfBBffffEdBBffffEdBB"
+  },
+  {
+    "model": "baseline",
+    "temperature": 1.0,
+    "index": 2,
+    "tokens": "RFggFgggRdFgFgFgggRdFgFgggRggggggggggggdFgggggggggggggFgagRaaaaCCFFCagggaaaaaCCFFCagggaaaaaCCFFCagggaaaaaCCFFCagggggggFFCagggggFFCagggCRaaaaaCCFFCagggaaaaaCCFFCaggggggFFCaggggggFFCagggggFFCagggFFCaggggaaaaaaaCCFFCaggggFFCagggggggFFFFFFFRFFFFFRggFggRggFggggRggFgCCagFFCaggdCRaaaagaCRCaaaaaCRFCagdCaCgaaFgRCaaaaaCRggFCaggdCRaaaagagaggggFFCagggggFFFCaggggggFFCaggggggFFCaggdCRaaaaagaCRCaaaaaCRggFccccccCRgggdFgRccCCaadCRggGgGFFFFFFRFFFFFFRFFFFFFEFFFFFFFFEFEFEDRDDDDDDDDDcDRDDDDDDDDcccccccDRDDDDDDccccccccccRDDDDDDDcccccccccRDDDccccccDRDDDDDDDcRffffffffffffffffRffffffffRgfgfccAABABBfFffRffffffRgfgfccAAB"
+  },
+  {
+    "model": "baseline",
+    "temperature": 1.0,
+    "index": 3,
+    "tokens": "cdagfdRacagfddRcdagfddRcdagfdRacagfddRcdaafgRacagfad"
+  },
+  {
+    "model": "baseline",
+    "temperature": 1.0,
+    "index": 4,
+    "tokens": "RaCaCaCadRCaddddddRdDdFdDaRCCCCGaaAGGRGGaaGaCaGCGFRdDdDCaCRDdDCDCCRCCGaRaCaCaCaCaCaCaCaCGGRaaAAGRDdDDdDCaGFaaFGaaCGFRaAAGRRaaaAAGRDDDDCDFDDDDaDRCaCCCGaRFDRaDFRaDFFDFDGGaDFFDRFGaCaCaCaCaaDCaaFGaaCDCDCDCDCaFGaaRCDCaCaDCDCDRFaDFFFDFFDaaDFFFGaaaDDDCDCaaFGaaCDCDCDCDCaaGaaaFDCDCDCaFGaaFFGaCcCDCaCaFGaCDCDCaGaGaaaCCRaDDDDCDCRCCGaRaDDDdDCaGFaa"
+  },
+  {
+    "model": "baseline",
+    "temperature": 1.0,
+    "index": 5,
+    "tokens": "cdaaRcaaRadcCCaRddcCacgFRFFFFFdccddcFFFcdRgFddcCaRaaaRdFFFaggacaacaacdcFRaaaadcCacgFRFFFFFdcRdcdcdRgacdcacgFRFFFFFFdcddcFFFcdRccccddccdccacgFccccacccggaaFdcRaaccccggaaFdcRgcccdRaccccadccccggaaFdcRgcccdRacccccadcccccggaaFdcRaaaaRdFFFaggacaacaacdcFRaaaaRdFFFaggacaacaacdcFRaaaaadcCacgFRFFFFFFdcddcFFFcdRccccddccdccacgFccccacccggaaFdcRaaaaaRdFFFaggacaRdFRaaaaadcCacgFFccccacdccccggaaFdcRgcccdRacccccadcccccadcccccggaaFdcRaaaaaRdFFFaggacaacaacdcFRaaaaaadcCacgFRFFFFFFdcddcFFFcdRcccccddccdccacgFccccaccggaaFdcRaaaaaaRdFRaaaaadcCacgFccccacdccccacdccccggaaFdcRaaaaaaRdFRaaaaaaaaRdFFFaggacaaRdFRaaaaaaadcCacg"
+  },
+  {
+    "model": "baseline",
+    "temperature": 1.2,
+    "index": 0,
+    "tokens": "ccEcEcffEffADEFfEcCcEcEEccfEEDDEABAfGAADAEcRAGfAAGfABAfFfAAGfAADAEcRAGfAAGfABAfFfAAGfAAGfABAfAAGfAAGfAADAEcRcEcffEffEcREGfEGfEfRAcAfDcBREfGGEfGGGABDRBfffREfARABffRCCCCBAAGAfRDBffREfARAABARccEcfAcEARcBAcRccEcfAcEARcBAccBAcRfDcBAGEfRfDcBAREfGGEfRAABARccEcfAcEARcBAccRcDfAcRccDfARfAfAABAffRffcBAGEfDcccDBRcEfGGEfRAcAfDcBREfGGEfARAABARccEcfAcEARAAABA"
+  },
+  {
+    "model": "baseline",
+    "temperature": 1.2,
+    "index": 1,
+    "tokens": "EddcCacERcEdFdFgadcEddcCcREFagFgFgFagRFgFgFggFagFdRFagFgadccREdcgRgadcAgRacdFdccRAEAggRdEAgFfFdcacagAaRaAADFdcccCacEAGGRGGGFRGgARGGGGFDRGGFRGGFAGRGGGFDcCcDRGGFRGGFAGFGFgGGFFCRgGFGGFFRgGFGGFF"
+  },
+  {
+    "model": "baseline",
+    "temperature": 1.2,
+    "index": 2,
+    "tokens": "EDDCBDDGBDAFEEFFFFAACGGGABCCCGABAFGGAABCBACCDFFAAFFEAEFFFFFAEFEDDDGBDAGAAGRFFAGFEDDCBDDGBDAGAAG"
+  },
+  {
+    "model": "baseline",
+    "temperature": 1.2,
+    "index": 3,
+    "tokens": "fDCaaBafRBBagRaDccDdEfGRfGfEGfRBDDDDCBDDDDDDCBDDDEDDBARGfEfRfEDfRDfGDDBDfDDBDfDDDBfDffffERDfGAGDfGDBDfDffERfGAAGRAGfEDfRABfRGDAGRffEfRfEDfRDfGDDBDfDfERfGAAGRAGfEDfRABfRABfDDDDBDfDDDBDfffffERfGAAG"
+  },
+  {
+    "model": "baseline",
+    "temperature": 1.2,
+    "index": 4,
+    "tokens": "RaaccacdFdcaccacdaaccdFdFcaccacacdagRaccacdFdFRaccacdFcaccacacdagRaccacdFdFRaccacdaaccacdFdFRaccacdagRaccacdFdFcaccacdagRafgadfRaccacdFRaccacdaaccdFRaccacdagRaccacdFdFRaccacdagFa"
+  },
+  {
+    "model": "baseline",
+    "temperature": 1.2,
+    "index": 5,
+    "tokens": "RDDEDBBBBDDEEDRDEGGEGGABAGBRGGGfRBAGGRDDEDBBAGEGREEfDREDRDDEDBBAGEGREEfDREEffREEffREEffREEffREEffRaaaaaaaRBBRBBDBAGGRABARAGARABARGBRABARARAGBRDBBcBAREEDDRDDEBRGREfDREEffRaaaaaBGAABBBAGRGGGfRBAGGRDDEDBBAGEGREEfDREEffREEffREEffREEff"
+  },
+  {
+    "model": "extended",
+    "temperature": 0.7,
+    "index": 0,
+    "tokens": "RDEfEDRfAAfRfffffEDffffEDDRDDEfEDRfAAfRfffffEDfffEDDRDDEfEDRfAAfRffffEDffffEDDRDDEfEDRfAAfRffffEDfffEDDRDDEfEDRfAAfRfffffEDffffEDDRDDEfED"
+  },
+  {
+    "model": "extended",
+    "temperature": 0.7,
+    "index": 1,
+    "tokens": "dEdRdEdRdEdEdRdEdRdEdEdRdEdRdEdRdEdRdEdRdEdRdEdRdEdRdEdREEdRdEdRdEdRdEdRdEdRdEd"
+  },
+  {
+    "model": "extended",
+    "temperature": 0.7,
+    "index": 2,
+    "tokens": "BcdEdddcdddBcdddcddcddcBRBcddddcBRfffffBBBcdRBcdddddcddcBRBcddddBcdddcddcddcBRBcddddcddcBRBcddddcddcBRBcddddcddcBcdddcBRBcdddddcddcBBRBcddddcddcBRBcddddcddcBRBcddddcddcddcBRBcddddcBcdddcBRBcddddcddcddcddcBcdddcBRBcddddcddcBcdddcddcBcdddcBRBcddddcddcBcdddcBRBcddddcddcBcddddcddcBcddddcBcddddcBcdddcBRBcdddddcddcBcdddcBcdddddcBcdddddcBcdddcBRBcdddddcddcBcddddcBcddddcBcddddcBcddddddcBcdddcBcdddddddcBcddddcBcdddcBcdddddcBcddddcBcdddddcBcddddcBcddddcBg"
+  },
+  {
+    "model": "extended",
+    "temperature": 0.7,
+    "index": 3,
+    "tokens": "gdRdddFFgdddddddddFFRddddFFRddddddFFRFFFFFFFdRddddFFFFFFFFFFFFddddFFRdFFFFFFFFFFFFdccccccRggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggaggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggagggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg"
+  },
+  {
+    "model": "extended",
+    "temperature": 0.7,
+    "index": 4,
+    "tokens": "ddddddddddddddddddddddddddFFdddddddddddddddddFFddddddddddddddddddddddddddddddFddddddddddddddddddddddddFFddddddFddddddddddddddddddddddddFddddddddddddddddddddddddddddddddddddddddddFddddddddddddddddddddddddFFddddddddddddddFdddddddddddddddFFdddddddddFFdddddddddddddddddFFdddddddddddddddddddddddddFddddddddFdddddddddddddddFddGFddFFFddFGdFFdFGdFFdFGdFFdFGdFFdFGdFFdFGdFFdFGdFFdFGdFFdFGdFFdFGdFFdFGdFFdFGdFFdFGdFFdFGdFFdFGdFFdFGdFFdFGdFFdFGdFFdFGdFFdFGdFFdFGdFFdFGdFFdFGdFFdFGdFFdFGdFFdFGdFFdFGdFFdFGdFFdFGdFFdFGdFFdFGdFFdFGdFFdFGdFFdFGdFFdFGdFFdFGdFFdFGdFFdFGdFFdFGdFFdFGdFFdFGdFFdFGdFFdFGdFFdFGdFFdFGdFFdF"
+  },
+  {
+    "model": "extended",
+    "temperature": 0.7,
+    "index": 5,
+    "tokens": "cBAAAAAAAgggfffffgEEfffffffgEEccBAARcccccccccEEEEAAAAARcccccccEEAAAAAABBBBBccREEEEEEAAAAAAAAAABBBBcccccAAAAAgggggggAAAAAgggggAAAAAggggggfgfgfggfgAAAAAAAggggggggAAAAAggggggggggggggfgggggfgfggfggfggfggfgfggfggfggfggfggfgfggfggfggfRffffffgfgfgfgfgfgfgfgfggfggfgfggfggfgfggfggfggfgfgfggfggfggfggfgfggfggfgfggfgfggfggfgggfgfggfgfgfgfggfgfgfggfgfggfgfggfgggfgfgfgfgfgfgggfgfggfgfgfgfggfgfgggfgfgfggfgfgfgfggfgfgfgfgfgfggfggfggfgfgfgfgfggfggfgfggfgfggfgfggfgfggfgfggfgfgfgfgfggfggfggfgfgfggfggfgfgfggfgfgfgfgfgfgfggfgfggfggfgfggfggfgfggfgfgfgfgfggfgfgfgfggfgfgfgfgfggfgfgfggfgfgfgfgfgfgfggfgfgfgfgfgfgfgfgfg"
+  },
+  {
+    "model": "extended",
+    "temperature": 0.9,
+    "index": 0,
+    "tokens": "CggggffFdRccCccRccCCCCCCCccRggCccRFdcRcCccg"
+  },
+  {
+    "model": "extended",
+    "temperature": 0.9,
+    "index": 1,
+    "tokens": "agffccRffaBggRffFFfRBBBagfaRfcFfcccaBcccdcaRagfccagfgfRcagfgfRacdaagfRdcagafaBagfaRacFgffFFddRffffFFFddccdRfffFFFfccdcagagfagagaaafagagaafggagaaffgaRfgagffgadfffgaRfgagfgagfgagfgaRffgagfgaRfgagfgaRfgagfgaRfgagfgagfgaRfgagfgaRfgagfgaRfgagfgaRffgagfgagfgaRfgagfgagfgagfgagaafggagaafggagaaffgaRfgagfgaRfgagfgaRfgagfgagfgaRfgagfgaRfgagfgadfffgaRfgagfgagfgaRfgagfgagfgaRfgagfgaRfgagfgaRfgagfgaRfgagfgagfgagfgagaafggagaafggagaafggagaafggagaafggagaafggagaafggagaafggagaafggagaafggagaaffgaRfgagffgagfgaRfgagfgagfgagfgagaagaafggagaafggagaafggagaafggagaafggagaagaafggagaafggagaafggagaagaafggagaafggagaafggagaaf"
+  },
+  {
+    "model": "extended",
+    "temperature": 0.9,
+    "index": 2,
+    "tokens": "agRFggFcRFggFaggFgRFggRFFgRFFgFdddFgFFFFdCRdFgFgRFFgFdddFgFFgRFFgFdRFgFdFFFgRFFgFdFFdFFFFgRFFgFddFgFFFFdCRdFgFgRFFgFdFFdFFFgRFFgFdFFdFFgRFFgFdFFdFFFFgRFFgFdcCRFFgFdFFdFFFgRFFgFdFFFgRFFFgFdFFFgRFFgFddFgFFgRFFFgFdFFdFFFgRFFgFdcCRFFgFdFFdFFFFFgRFFgFdcCRFFgFdFFdFFFgRFFgFdFFdFFFFFgRFFgFdcCRFFgFdFFdFFFgRFFgFdcCRFFgFdFFdFFFFgRFFgFdcCRFFgFdFFdcCRFFgFdFFdFFFFFFgRFFgFdcCRFFgFdFFdFdFFFFgRFFgFdcCRFFgFdFFdFFFFFgRFFgFdcCRFFgFdFFdFFFFgRFFFgFdcCRFFgFdFFdcCRFFgFdFFdcCRFFgFdFFdFFFgRFFgFdcCRFFgFdFFdFFdcCRFFgFdFFdFFFgRFFgFdcCRFFgFdFFdcCRFFgFdFFdcCRFFgFdFFdFFFgRFFgFdcCRFFgFdFFdFFFFgRFFgFdcCRFFgFdFFdcCRFFgFdFFdFFdF"
+  },
+  {
+    "model": "extended",
+    "temperature": 0.9,
+    "index": 3,
+    "tokens": "RddddddfgdddcBcBcBcgfggRddRdddddfgdddcBcBcgfggRBBgBgRdccBcBcfdcBgBBgBdfgfgfdcBgBBgBfgfgfdcBgBfgfgfgfdcBgBBgfgfgfdcBgBBgfgfgfdcBgBBgfgfgfdcBgBBgfgfgfdcBRgddddddBBddddddddBBBdddddddBBBddddddddBBBdddddddBBBBddddddddBBBBgBBfffffEEEdcccccccdddCCCCCCCBBBBBABBBBABBBBBBBABBBBBBBBBBBABBBBBBBBBBBBBBBBABBCBBBBABRBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBRBBBBBBBBBBBBBBBBBBBBBBBBBBBBBgdBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBgdBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB"
+  },
+  {
+    "model": "extended",
+    "temperature": 0.9,
+    "index": 4,
+    "tokens": "RfffffffEDEDBABRfffffEDfffffffffEDEDBABRffffffEDEDRffffffEDEDRBABRffffffEDEDBABRffffffEDEDRfffffEDEDBABRfffffEDEDRffffEDEDBABRffffffffEDEDBABRfffffffEDEDRffffEDEDRfffffEDEDRffffEDEDBABRfffffEDEDBAB"
+  },
+  {
+    "model": "extended",
+    "temperature": 0.9,
+    "index": 5,
+    "tokens": "CCCCCaCCCCaCCCCaCCCaaaaaaggGGFFFFFFFFddFFFdFGFdGRdFFFFFFFFdGddFFFFdFFFdDCdDCaCaCCCCDdDCdFGFdCCdffffEDEDBAGGfEEDEDfEDEfEDEBAGGfEEDEDfEDEfEDEfEDEBAGGfEEDEDfEDEfEDE"
+  },
+  {
+    "model": "extended",
+    "temperature": 1.0,
+    "index": 0,
+    "tokens": "DaaBagRBcDDDDccRcDdEFEEdEdBRBBBBBdddBaBaRBBBBBdcRBaBaBBRBBBBdcaaBagRBcddcBRBBBBBdcaaBagRBcddcBRBBBBcdcfBaaBagRaBccggfRcddEdcfBafFfddRcdEdEdEfBaaaBccdccBaaBagRBcddcfBagBBcdcaaBagRBcddcBRBBBBcdcaaBagRBcddcBRBBBcdcfBaaBagRaBccggfRcddEdcfBafFfddRcdEdEdEfBaaaBccdccBaaBagRBcddcB"
+  },
+  {
+    "model": "extended",
+    "temperature": 1.0,
+    "index": 1,
+    "tokens": "FDRFDRFDRGGRGFGFGAFFFGDFRFDRGGRGFGFGFGAFFFFGDFDRDDAAFRFDRFDRGGRGFGFGFGAFFFGDFDRFDRGGRGFGFGAFFFFGDFDRFDRGGRGFGFGFGAFFFFGDFDRFDRGGRGFGFGFGDFDFDFDFDGaGaGaGaGaGaGaGFGFD"
+  },
+  {
+    "model": "extended",
+    "temperature": 1.0,
+    "index": 2,
+    "tokens": "FcccdcCFdcCaagccCCcCCaCcCCaCccCaCFCFCFgFCFEFEFEFEFEFRFFFFFFFFFFFFFFFFFgFgFcccgFgFgFFgFFFFFFFFFFFFFFFFFFFgFgFFFFFFFFFFRFFFFFFgF"
+  },
+  {
+    "model": "extended",
+    "temperature": 1.0,
+    "index": 3,
+    "tokens": "dfddRddacdRddacdRfddRddacdRddacdRdfddRddacdRddacdRdfddRddacdRdfddRddacdRdfddRddacdRdfddRddacdRfddRddacdRddacdRdfddRddacdRdfdd"
+  },
+  {
+    "model": "extended",
+    "temperature": 1.0,
+    "index": 4,
+    "tokens": "dddddCCaGFdRdGaaCGFdRGaaCRGaaGaCGFdRdGaaGaCGFdRGaaGaCGFdRGaaCRGaaGaCGFdRdGaaGaCGFdRdGaaGaCGFdRGaaGaCGFdRGaaGaCGFdRGaaGaCGFdRGaaCRGaaGaCGFdRdGaaGaCGFdRGaaGaCGFdRGaaGaCGFdRGaaCGFdRGaaGaCGFdRGaaCGFdRdGaaGaCGFdRGaaCGFdRGaaCGFdRGaaGaCGFdRGaaGaCGFdRGaaGaCGFdRGaaCGFdRGaaCGFdRGaaCGFdRGaaCRGaaGaCGFdRGaaGaCGFdRGaaCGFdRGaaGaCGFdRGaaCGFdRGaaGaCGFdRGaaCGFd"
+  },
+  {
+    "model": "extended",
+    "temperature": 1.0,
+    "index": 5,
+    "tokens": "AEfERAcEcAARAffGAARfcEfcBAcAfARccEfccBRAccBRcAfcBAfAfAEfARfcEfcAcAAAAffEfABcfAEfAcBfAEfABcfAEfAEfAcBfAEfAcBfAEfAEfA"
+  },
+  {
+    "model": "extended",
+    "temperature": 1.2,
+    "index": 0,
+    "tokens": "acagfgfagfdRBgBgBgBggBRDfAAcBRBgfAAADfAAcRcagfgfagfAAADfAAcRcagfdfRAfAfAfABAAfAABRBBAfAfAfAAABBAccccfcccccfccccBfAAAggggffffEgRfffEgEgAgERffffEgEgAgERfffEgEgAgERfffEgEgAgEgAgEfffEgEfffEgEffffEgEffEgEfffEgEfffffEgEfffEgEfffEgEgAgEfffEgEfffEgEfffEgEfffEgEffffEgEfffEgEffffEgEffEgEffffEgEfffEgEffEgEfffEgEfffEgEfffEgEffEgEffffEgEfffEgEffffEgEfffEgEfffEgEEffEgE"
+  },
+  {
+    "model": "extended",
+    "temperature": 1.2,
+    "index": 1,
+    "tokens": "aAaCAAGRDDDDDCCaaaCCGFdGGGGFFdGGGGFFdFCaCFdaaaCAEDEECCARdDCDGECCARdDCDEDCACFdDRGGGEGARCEAdDDCERFFGFFEDFEDCaRCEFGFEDFaCRFFEDCCRGGGECAAaCREAdDGGEGEARaaaAGGEFEDRDEAAGGEGRaAGGAAGEAAaCCaaAGGFFFAAGFFCRCEGGFRCDDRDCCRDEDCDCARdDRDCCaaCCDRdGGGRFdDCaaRAAAaCFFCRDCDFFFRdDFFFGDCRFFFFFEDCCRDdFFFFEDCCDCRFFFFGDCRFFFFEDCCDREDRFFGFEDCDCREDREDCCREDCREDCREDCRAGDDCREDDCCREDCREDaRDFFEDCCRDdFCaDRa"
+  },
+  {
+    "model": "extended",
+    "temperature": 1.2,
+    "index": 2,
+    "tokens": "DDFDFDGGGDDCAGFFGFDDFDGGADFRaaCDCCACADCCACADCDEFEDRFEDRFEDRFAGRFEDFEFEDAGGAGFGAADAGAAFaaaaAGFGAADAGAAAFaaaaGAAGFGFRDAAAGDAGFADACDFGFRFDRDFGFDARCDFDDaGGRFCDFDRFDRDFCDAGFDRFDRCCCACADCCACCADCCACAFAGFDDFDGGGDDCAGFFGFDDFDGGADFRaaCDCCACADCCACADCCACADCDEFEDRFEDRFAGRFEDRDdDCCARFEDCDC"
+  },
+  {
+    "model": "extended",
+    "temperature": 1.2,
+    "index": 3,
+    "tokens": "fDCaaBaBaBaBaBagAgAgAfGBcAfgDcgAGDgGCaGFFdDCaDGgaGFAFAFGDGRfGDGgADAfGDGRfGDGgAFFDGGRfGDGgADAfGDGRfGDGgAFFDCaCaCDFDFDCDFDCDFRCDCDFDFDFDCDFDCDF"
+  },
+  {
+    "model": "extended",
+    "temperature": 1.2,
+    "index": 4,
+    "tokens": "gDDCFACCCARGGFFEFFGDDDDDCFACCARGGFFEFFGDDREFCFFFEDAACDRaaaCaAAADFAAAAAFEDFDRFCFFEDAGDDCDFRCDFDFRAGDFRADFRADFcccDRCCCFCFDAGDFRGDCDCRACCEGEFRAACDRACCDADRACEEDDRACEDDRACEDDACRCDEDEEEDDRFEEDDRACCDADRFEDDRFEDDRFEDDRFEDDRFEDDRACCDADRACEFDDRDFEDDRBBBBBBBBBBBGGGGRBBBBBBBGGGRBBBBBGBGGGGREBBBBBBBGGREBBBBBGGREGGREGGGEDGGRCBBBBBBGGREGGREGGGREGGBBRDDEGEDGDRBAGGEDGGRfARfBADBfBAGABRBAGBARfBAAABREDGGEDGGRfARfBADBfBAGABRBBGGAREGGGRBEEGGBGREGGGEDGGRfARfBADBfBAGABRBAGBARfBAAABREDGGEDGGRfARfBADBfBAGABRBAGBARfBAAABRfBAAABREGGGREGGG"
+  },
+  {
+    "model": "extended",
+    "temperature": 1.2,
+    "index": 5,
+    "tokens": "FggaRFgRaFaFRggagggaFRcccCagCgRgaRCgRggffFFRgFFFggFFgRFFFggaRFgRaFaFRggagggaFRcccCagCgRgaRCgRggffFFRgFFFggFFgRFFggFFgRggagggaFRcccCagCgRgaRCg"
+  }
+]

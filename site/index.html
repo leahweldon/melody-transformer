@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Melody Transformer · Listen</title>
+<meta name="description" content="Listen to melodies written by two small Transformers trained on a corpus of single-octave melodies.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%F0%9F%8E%B5%3C/text%3E%3C/svg%3E">
+<style>
+  :root {
+    --paper: #f4f0e6; --panel: #fbf8f1; --ink: #1c1b19; --muted: #7d7566; --rule: #cdc5b3;
+    --kicker: #7a4a1f; --real: #1c1b19; --baseline: #3f5e73; --extended: #a5452f; --sharp: #efe9dc;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "DejaVu Serif", Georgia, serif;
+    --mono: ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--serif); line-height: 1.5; }
+  main { max-width: 1080px; margin: 0 auto; padding: 56px 28px 80px; }
+  .kicker { font: 600 12px/1 var(--mono); letter-spacing: 3px; color: var(--kicker); text-transform: uppercase; }
+  h1 { font-size: clamp(38px, 6vw, 60px); letter-spacing: -1px; line-height: 1.05; margin: 14px 0 12px; }
+  .lede { font-size: 20px; color: #3b3833; max-width: 760px; margin: 0; }
+  .links { margin-top: 18px; font: 13px var(--mono); letter-spacing: .5px; }
+  .links a { color: var(--ink); margin-right: 18px; }
+  h2 { font-size: 24px; margin: 52px 0 6px; }
+  .note { color: var(--muted); margin: 0 0 18px; max-width: 760px; }
+  hr { border: 0; border-top: 1.5px solid var(--rule); margin: 36px 0 0; }
+
+  .player { background: var(--panel); border: 1.5px solid var(--ink); margin-top: 30px; }
+  .player-head { display: flex; align-items: center; gap: 16px; padding: 14px 18px; border-bottom: 1px solid var(--rule); flex-wrap: wrap; }
+  .player-title { font-size: 18px; flex: 1; min-width: 220px; }
+  .player-title small { display: block; font: 12px var(--mono); color: var(--muted); letter-spacing: .5px; }
+  button.play { font: 600 14px var(--mono); letter-spacing: 1px; background: var(--ink); color: var(--paper); border: 0; padding: 10px 18px; border-radius: 999px; cursor: pointer; min-width: 98px; }
+  button.play:focus-visible, .card:focus-visible, select:focus-visible, input:focus-visible { outline: 2px solid var(--kicker); outline-offset: 2px; }
+  label.tempo { font: 12px var(--mono); color: var(--muted); display: flex; align-items: center; gap: 8px; }
+  canvas#roll { display: block; width: 100%; height: 260px; }
+  .stats { display: flex; gap: 28px; padding: 12px 18px; border-top: 1px solid var(--rule); font: 12px var(--mono); color: var(--muted); flex-wrap: wrap; }
+  .stats b { color: var(--ink); font-weight: 600; }
+
+  .featured { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .controls { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 16px; }
+  .controls label { font: 12px var(--mono); color: var(--muted); display: flex; flex-direction: column; gap: 6px; letter-spacing: .5px; }
+  select { font: 15px var(--serif); background: var(--panel); border: 1.5px solid var(--ink); padding: 7px 10px; color: var(--ink); border-radius: 0; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .card { background: var(--panel); border: 1.5px solid var(--rule); padding: 12px 14px 10px; cursor: pointer; text-align: left; font: inherit; color: inherit; transition: border-color .15s; }
+  .card:hover, .card.active { border-color: var(--ink); }
+  .card .label { font-size: 15px; }
+  .card .meta { font: 11px var(--mono); color: var(--muted); margin-top: 6px; letter-spacing: .3px; }
+  .card canvas { width: 100%; height: 64px; display: block; margin-top: 8px; }
+  .legend { font: 12px var(--mono); color: var(--muted); margin-top: 26px; }
+  footer { margin-top: 64px; font-size: 14px; color: var(--muted); border-top: 1.5px solid var(--rule); padding-top: 18px; }
+  footer a { color: var(--ink); }
+  @media (max-width: 820px) { .featured, .grid { grid-template-columns: 1fr; } main { padding-top: 36px; } }
+</style>
+</head>
+<body>
+<main>
+  <div class="kicker">Melody Transformer · Listen</div>
+  <h1>Melodies written by a Transformer</h1>
+  <p class="lede">Two small decoder-only Transformers that write single-octave melodies one note at a time. Press play on a real tune the models never saw, then on what they wrote.</p>
+  <div class="links"><a href="https://github.com/leahweldon/melody-transformer">Code and results on GitHub →</a></div>
+
+  <section class="player" aria-label="Player">
+    <div class="player-head">
+      <div class="player-title" id="now">Choose a melody<small>&nbsp;</small></div>
+      <label class="tempo">Speed <input id="tempo" type="range" min="3" max="10" step="0.5" value="6" aria-label="Notes per second"></label>
+      <button class="play" id="play" type="button">▶ Play</button>
+    </div>
+    <canvas id="roll" aria-label="Piano roll of the selected melody"></canvas>
+    <div class="stats" id="stats"></div>
+  </section>
+
+  <h2>Start here</h2>
+  <p class="note" id="featured-note">A held-out tune that the models never saw in any key, then one melody from each model at temperature 1.0.</p>
+  <div class="featured" id="featured"></div>
+
+  <h2>Every generated melody</h2>
+  <p class="note">Six melodies for each model, training set and sampling temperature. Low temperatures tend to settle into a loop; high ones wander.</p>
+  <div class="controls">
+    <label>Training <select id="run"></select></label>
+    <label>Model <select id="model"><option value="baseline">Baseline · 10.7M</option><option value="extended">Extended · 25.4M</option></select></label>
+    <label>Temperature <select id="temp"><option>0.7</option><option>0.9</option><option selected>1.0</option><option>1.2</option></select></label>
+  </div>
+  <div class="grid" id="grid"></div>
+  <p class="legend" id="legend">Distinct: share of 8-note phrases that are different. Copied: share of 16-note phrases found in the training tunes, in any key.</p>
+
+  <footer>Built from the saved results in <a href="https://github.com/leahweldon/melody-transformer">leahweldon/melody-transformer</a>. Melodies are pitch classes in one octave with fixed note lengths, so they play back at a steady pulse. The sound is synthesised in your browser.</footer>
+</main>
+
+<script>
+const NOTES = "CcDdEFfGgAaB";
+const NAMES = ["C","C♯","D","D♯","E","F","F♯","G","G♯","A","A♯","B"];
+const COLOURS = { real: "#1c1b19", baseline: "#3f5e73", extended: "#a5452f" };
+let data, current = null, audio = null, playing = null;
+
+const label = m => m.group === "real" ? "Held-out tune (never seen in training)"
+  : `${m.model === "baseline" ? "Baseline" : "Extended"} model · temperature ${m.temperature.toFixed(1)}`;
+const colour = m => COLOURS[m.group === "real" ? "real" : m.model];
+const notesOf = m => [...m.tokens].map((ch, step) => ({ ch, step })).filter(x => NOTES.includes(x.ch));
+
+function drawRoll(canvas, m, { steps = null, playhead = null, mini = false } = {}) {
+  const dpr = window.devicePixelRatio || 1, w = canvas.clientWidth, h = canvas.clientHeight;
+  canvas.width = w * dpr; canvas.height = h * dpr;
+  const g = canvas.getContext("2d"); g.scale(dpr, dpr);
+  const left = mini ? 0 : 34, n = steps || m.tokens.length, cw = (w - left - 8) / n, rh = (h - (mini ? 4 : 16)) / 12;
+  const y = row => (mini ? 2 : 8) + (11 - row) * rh;
+  g.fillStyle = "#fbf8f1"; g.fillRect(0, 0, w, h);
+  for (let r = 0; r < 12; r++) if (NOTES[r] === NOTES[r].toLowerCase()) { g.fillStyle = "#efe9dc"; g.fillRect(left, y(r), w - left - 8, rh); }
+  if (!mini) { g.fillStyle = "#7d7566"; g.font = "11px ui-monospace, monospace"; [0,4,7,11].forEach(r => g.fillText(NAMES[r], 8, y(r) + rh * 0.72)); }
+  for (const { ch, step } of notesOf(m)) {
+    if (step >= n) break;
+    const past = playhead === null || step <= playhead;
+    g.globalAlpha = past ? 1 : 0.28; g.fillStyle = colour(m);
+    g.fillRect(left + step * cw + cw * 0.1, y(NOTES.indexOf(ch)) + rh * 0.14, Math.max(cw * 0.8, 1), rh * 0.72);
+  }
+  g.globalAlpha = 1;
+  if (playhead !== null) { g.fillStyle = "#c9a227"; g.fillRect(left + (playhead + 0.5) * cw - 1, 0, 2, h); }
+}
+
+function stop() {
+  if (playing) { cancelAnimationFrame(playing.raf); playing.nodes.forEach(o => { try { o.stop(); } catch {} }); playing = null; }
+  document.getElementById("play").textContent = "▶ Play";
+  if (current) drawRoll(document.getElementById("roll"), current);
+}
+
+function play() {
+  if (!current) return;
+  if (playing) return stop();
+  audio = audio || new (window.AudioContext || window.webkitAudioContext)();
+  audio.resume();
+  const rate = parseFloat(document.getElementById("tempo").value), dur = 1 / rate, t0 = audio.currentTime + 0.08;
+  const master = audio.createGain(); master.gain.value = 0.22; master.connect(audio.destination);
+  const nodes = [];
+  for (const { ch, step } of notesOf(current)) {
+    const f = 261.63 * Math.pow(2, NOTES.indexOf(ch) / 12), start = t0 + step * dur;
+    for (const [type, mult, level] of [["triangle", 1, 1], ["sine", 2, 0.18]]) {
+      const o = audio.createOscillator(), env = audio.createGain();
+      o.type = type; o.frequency.value = f * mult;
+      env.gain.setValueAtTime(0, start);
+      env.gain.linearRampToValueAtTime(level, start + 0.012);
+      env.gain.exponentialRampToValueAtTime(level * 0.35, start + dur * 0.5);
+      env.gain.exponentialRampToValueAtTime(0.0001, start + dur * 0.95);
+      o.connect(env).connect(master); o.start(start); o.stop(start + dur);
+      nodes.push(o);
+    }
+  }
+  const total = current.tokens.length, canvas = document.getElementById("roll");
+  playing = { nodes, raf: 0 };
+  document.getElementById("play").textContent = "■ Stop";
+  const tick = () => {
+    const step = Math.floor((audio.currentTime - t0) / dur);
+    if (step >= total) return stop();
+    drawRoll(canvas, current, { playhead: Math.max(step, 0) });
+    playing.raf = requestAnimationFrame(tick);
+  };
+  tick();
+}
+
+function select(m, autoplay = false) {
+  stop();
+  current = m;
+  document.querySelectorAll(".card").forEach(c => c.classList.toggle("active", c.dataset.id === m.id));
+  const notes = notesOf(m).length;
+  document.getElementById("now").innerHTML = `${label(m)}<small>${m.group === "real" ? "One of the 36 tunes held out from training" : data.groups[m.group]}</small>`;
+  document.getElementById("stats").innerHTML =
+    `<span><b>${notes}</b> notes</span><span><b>${m.tokens.length - notes}</b> rests</span>` +
+    `<span>distinct <b>${m.distinct.toFixed(2)}</b></span><span>copied <b>${m.copied.toFixed(2)}</b></span>` +
+    (m.group === "real" ? "" : `<span>${m.ended ? "ended on its own" : "stopped at 600 steps"}</span>`);
+  drawRoll(document.getElementById("roll"), m);
+  if (autoplay) play();
+}
+
+function card(m) {
+  const b = document.createElement("button");
+  b.className = "card"; b.type = "button"; b.dataset.id = m.id;
+  b.innerHTML = `<div class="label">${label(m)}</div><canvas></canvas><div class="meta">${m.tokens.length} steps · distinct ${m.distinct.toFixed(2)}</div>`;
+  b.addEventListener("click", () => { select(m, true); document.querySelector(".player").scrollIntoView({ behavior: "smooth", block: "nearest" }); });
+  requestAnimationFrame(() => drawRoll(b.querySelector("canvas"), m, { steps: 96, mini: true }));
+  return b;
+}
+
+function renderGrid() {
+  const run = document.getElementById("run").value, model = document.getElementById("model").value, t = parseFloat(document.getElementById("temp").value);
+  const grid = document.getElementById("grid"); grid.innerHTML = "";
+  data.melodies.filter(m => m.group === run && m.model === model && m.temperature === t).forEach(m => grid.appendChild(card(m)));
+}
+
+fetch("melodies.json").then(r => r.json()).then(d => {
+  data = d;
+  const run = document.getElementById("run");
+  Object.entries(d.groups).forEach(([k, v]) => run.add(new Option(v, k)));
+  run.value = d.default_group;
+  document.getElementById("legend").textContent += ` Held-out tunes have a median distinct score of ${d.real_distinct.toFixed(2)}.`;
+  const byId = Object.fromEntries(d.melodies.map(m => [m.id, m]));
+  d.featured.forEach(id => document.getElementById("featured").appendChild(card(byId[id])));
+  ["run", "model", "temp"].forEach(id => document.getElementById(id).addEventListener("change", renderGrid));
+  renderGrid();
+  select(byId[d.featured[0]]);
+});
+document.getElementById("play").addEventListener("click", play);
+window.addEventListener("resize", () => { if (current && !playing) drawRoll(document.getElementById("roll"), current); });
+</script>
+</body>
+</html>
