@@ -57,7 +57,7 @@ Both train for 5,000 steps with AdamW on random 256-token windows, in batches of
 
 ## Generating melodies
 
-The trained models from the held-out run are on the [Releases](https://github.com/leahweldon/melody-transformer/releases) page.
+The trained models are on [Hugging Face](https://huggingface.co/weldonl/melody-transformer) and the [Releases](https://github.com/leahweldon/melody-transformer/releases) page.
 
 ```bash
 pip install torch mido
